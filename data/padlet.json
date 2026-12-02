@@ -10,6 +10,20 @@
   "ausfall_section": "Stundenausfall/Vertretungsplan",
   "posts": [
     {
+      "id": "4169596495",
+      "title": "Adventssingen",
+      "html": "",
+      "text": "",
+      "section": "Wichtige Informationen",
+      "url": "https://padlet.com/veerchristina/padlet-schatzelberg-gs-eltern-7w4dic7m9gbtmex7/wish/j40PQD704RmJavXB",
+      "attachment": "Einladung_Adventssingen_Eltern_1.pdf",
+      "created_at": "2026-12-02T07:10:00.905Z",
+      "updated_at": "2026-12-02T07:10:00.909Z",
+      "pinned": false,
+      "ausfall": false,
+      "plan": null
+    },
+    {
       "id": "4166176792",
       "title": "Aktuell Montag",
       "html": "",
@@ -57,13 +71,13 @@
     {
       "id": "4150876212",
       "title": "Weihnachtsbasteln",
-      "html": "<p>Liebe Eltern und Erziehungsberechtigte,</p><p>am 4.12.26 findet in unserer Schule der weihnachtliche Bastelnachmittag statt. </p><p>Da alle Schulbeschäftigten an diesem Nachmittag teilnehmen, schließt der Hort/SpB bereits um 15:00 Uhr und es wird nur noch eine Notbetreuung geben. Bitte holen Sie Ihr Kind bis zu dieser Uhrzeit ab.</p><p>Falls Sie eine Notbetreuung für Ihr Kind brauchen,</p><p>melden Sie das bitte bis zum 25.11.26 im Sekretariat an. Bitte mit Namen / Klasse des Kindes und bis zu welcher Uhrzeit Betreuung benötigt wird.</p><p>Mail: sekretariat@schaetzelberg.schule.berlin.de</p><p>Vielen Dank.</p><p>Wir freuen uns auf einen schönen Nachmittag.</p>",
-      "text": "Liebe Eltern und Erziehungsberechtigte,\nam 4.12.26 findet in unserer Schule der weihnachtliche Bastelnachmittag statt.\nDa alle Schulbeschäftigten an diesem Nachmittag teilnehmen, schließt der Hort/SpB bereits um 15:00 Uhr und es wird nur noch eine Notbetreuung geben. Bitte holen Sie Ihr Kind bis zu dieser Uhrzeit ab.\nFalls Sie eine Notbetreuung für Ihr Kind brauchen,\nmelden Sie das bitte bis zum 25.11.26 im Sekretariat an. Bitte mit Namen / Klasse des Kindes und bis zu welcher Uhrzeit Betreuung benötigt wird.\nMail: sekretariat@schaetzelberg.schule.berlin.de\nVielen Dank.\nWir freuen uns auf einen schönen Nachmittag.",
+      "html": "<p>Liebe Eltern und Erziehungsberechtigte,</p><p>am 4.12.26 findet nun unserer weihnachtlicher Bastelnachmittag statt. </p><p>Da alle Schulbeschäftigten an diesem Nachmittag teilnehmen, gibt es im Hort/SpB ab 15:00 Uhr nur noch eine Notbetreuung. </p><p>Falls Sie eine Notbetreuung für Ihr Kind brauchen,</p><p>melden Sie das bitte unverzüglich im Sekretariat an (mit Namen / Klasse des Kindes und bis zu welcher Uhrzeit Betreuung benötigt wird). Diese Kinder nehmen an der Veranstaltung nicht teil.</p><p>Mail: sekretariat@schaetzelberg.schule.berlin.de</p><p>Vielen Dank.</p><p>Wir freuen uns auf einen schönen Nachmittag.</p>",
+      "text": "Liebe Eltern und Erziehungsberechtigte,\nam 4.12.26 findet nun unserer weihnachtlicher Bastelnachmittag statt.\nDa alle Schulbeschäftigten an diesem Nachmittag teilnehmen, gibt es im Hort/SpB ab 15:00 Uhr nur noch eine Notbetreuung.\nFalls Sie eine Notbetreuung für Ihr Kind brauchen,\nmelden Sie das bitte unverzüglich im Sekretariat an (mit Namen / Klasse des Kindes und bis zu welcher Uhrzeit Betreuung benötigt wird). Diese Kinder nehmen an der Veranstaltung nicht teil.\nMail: sekretariat@schaetzelberg.schule.berlin.de\nVielen Dank.\nWir freuen uns auf einen schönen Nachmittag.",
       "section": "Wichtige Informationen",
       "url": "https://padlet.com/veerchristina/padlet-schatzelberg-gs-eltern-7w4dic7m9gbtmex7/wish/L8KjW9Bd2L9oaJbv",
       "attachment": "Flyer_Weihnachtsbasteln.pdf",
       "created_at": "2026-11-17T13:12:45.063Z",
-      "updated_at": "2026-11-17T13:12:45.068Z",
+      "updated_at": "2026-12-02T06:55:16.595Z",
       "pinned": false,
       "ausfall": false,
       "plan": null
@@ -181,5 +195,5 @@
       "plan": null
     }
   ],
-  "content_changed_at": "2026-12-01T11:44:23+01:00"
+  "content_changed_at": "2026-12-02T09:50:38+01:00"
 }
