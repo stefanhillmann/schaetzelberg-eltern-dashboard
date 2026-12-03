@@ -10,6 +10,58 @@
   "ausfall_section": "Stundenausfall/Vertretungsplan",
   "posts": [
     {
+      "id": "4171316863",
+      "title": "Kursangebot",
+      "html": "",
+      "text": "",
+      "section": "Elternkurse",
+      "url": "https://padlet.com/veerchristina/padlet-schatzelberg-gs-eltern-7w4dic7m9gbtmex7/wish/94PGWnLkDpAbQLRV",
+      "attachment": "Plakat_ADHS_2027_Pubert_t.pdf",
+      "created_at": "2026-12-03T07:40:48.211Z",
+      "updated_at": "2026-12-03T07:40:48.214Z",
+      "pinned": false,
+      "ausfall": false,
+      "plan": null
+    },
+    {
+      "id": "4171233271",
+      "title": "Aktuell Donnerstag",
+      "html": "",
+      "text": "",
+      "section": "Stundenausfall/Vertretungsplan",
+      "url": "https://padlet.com/veerchristina/padlet-schatzelberg-gs-eltern-7w4dic7m9gbtmex7/wish/x5m7aoRKGEe4WkAV",
+      "attachment": "Eltern_VP_26_12_03.pdf",
+      "created_at": "2026-12-03T06:28:37.633Z",
+      "updated_at": "2026-12-03T06:28:37.637Z",
+      "pinned": false,
+      "ausfall": true,
+      "plan": {
+        "title": "Ausfall der Randstunden",
+        "date": "2026-12-03",
+        "weekday": "Donnerstag",
+        "rows": [
+          {
+            "stunde": "1.",
+            "klasse": "5b",
+            "info": "Entfällt/Betreuung gewährleistet"
+          },
+          {
+            "stunde": "5.+6.",
+            "klasse": "6a",
+            "info": "Entfällt/Betreuung gewährleistet"
+          },
+          {
+            "stunde": "5.+6.",
+            "klasse": "4c",
+            "info": "Entfällt/Betreuung ist gewährleistet"
+          }
+        ],
+        "notes": [
+          "Musikbetonungskurse von Abd entfallen bis auf Weiteres."
+        ]
+      }
+    },
+    {
       "id": "4169596495",
       "title": "Adventssingen",
       "html": "",
@@ -22,37 +74,6 @@
       "pinned": false,
       "ausfall": false,
       "plan": null
-    },
-    {
-      "id": "4166176792",
-      "title": "Aktuell Montag",
-      "html": "",
-      "text": "",
-      "section": "Stundenausfall/Vertretungsplan",
-      "url": "https://padlet.com/veerchristina/padlet-schatzelberg-gs-eltern-7w4dic7m9gbtmex7/wish/Ae2Rav7Boe9bQnz4",
-      "attachment": "Eltern_VP_26_11_30.pdf",
-      "created_at": "2026-11-30T06:30:41.843Z",
-      "updated_at": "2026-11-30T06:30:41.846Z",
-      "pinned": false,
-      "ausfall": true,
-      "plan": {
-        "title": "Ausfall der Randstunden",
-        "date": "2026-11-30",
-        "weekday": "Montag",
-        "rows": [
-          {
-            "stunde": "1.",
-            "klasse": "6a",
-            "info": "Entfällt/Betreuung ist gewährleistet"
-          },
-          {
-            "stunde": "5.-7.",
-            "klasse": "3c",
-            "info": "Entfällt/Betreuung ist gewährleistet"
-          }
-        ],
-        "notes": []
-      }
     },
     {
       "id": "4152469967",
@@ -83,20 +104,6 @@
       "plan": null
     },
     {
-      "id": "4137951165",
-      "title": "Elternkurs",
-      "html": "",
-      "text": "",
-      "section": "Elternkurse",
-      "url": "https://padlet.com/veerchristina/padlet-schatzelberg-gs-eltern-7w4dic7m9gbtmex7/wish/v3w8ZwxOwrRoWN52",
-      "attachment": "DJS_WUT_November2026.pdf",
-      "created_at": "2026-11-09T09:18:21.543Z",
-      "updated_at": "2026-11-09T09:18:21.548Z",
-      "pinned": false,
-      "ausfall": false,
-      "plan": null
-    },
-    {
       "id": "4137950814",
       "title": "Elternkurs ADHS",
       "html": "",
@@ -106,20 +113,6 @@
       "attachment": "Plakat_ADHS_November_2026.pdf",
       "created_at": "2026-11-09T09:18:00.557Z",
       "updated_at": "2026-11-09T09:18:00.562Z",
-      "pinned": false,
-      "ausfall": false,
-      "plan": null
-    },
-    {
-      "id": "4127169173",
-      "title": "Neue Elternkurse",
-      "html": "",
-      "text": "",
-      "section": "Elternkurse",
-      "url": "https://padlet.com/veerchristina/padlet-schatzelberg-gs-eltern-7w4dic7m9gbtmex7/wish/dMA1W8KAndmXZ4OV",
-      "attachment": "NewsletterEFBOkt26.pdf",
-      "created_at": "2026-11-02T10:07:49.595Z",
-      "updated_at": "2026-11-02T10:07:49.601Z",
       "pinned": false,
       "ausfall": false,
       "plan": null
@@ -195,5 +188,5 @@
       "plan": null
     }
   ],
-  "content_changed_at": "2026-12-02T09:50:38+01:00"
+  "content_changed_at": "2026-12-03T12:21:39+01:00"
 }
