@@ -10,6 +10,39 @@
   "ausfall_section": "Stundenausfall/Vertretungsplan",
   "posts": [
     {
+      "id": "4171777792",
+      "title": "Freitag, 04.12. vorab",
+      "html": "",
+      "text": "",
+      "section": "Stundenausfall/Vertretungsplan",
+      "url": "https://padlet.com/veerchristina/padlet-schatzelberg-gs-eltern-7w4dic7m9gbtmex7/wish/Ae2Rav7plqdAQnz4",
+      "attachment": "Eltern_VP_26_12_04.pdf",
+      "created_at": "2026-12-03T14:49:04.453Z",
+      "updated_at": "2026-12-03T14:49:04.457Z",
+      "pinned": false,
+      "ausfall": true,
+      "plan": {
+        "title": "Ausfall der Randstunden",
+        "date": "2026-12-04",
+        "weekday": "Freitag",
+        "rows": [
+          {
+            "stunde": "1.",
+            "klasse": "3a",
+            "info": "Entfällt/Betreuung gewährleistet"
+          },
+          {
+            "stunde": "1.",
+            "klasse": "4c",
+            "info": "Entfällt/Betreuung gewährleistet"
+          }
+        ],
+        "notes": [
+          "Musikbetonungskurse von Abd entfallen bis auf Weiteres."
+        ]
+      }
+    },
+    {
       "id": "4171316863",
       "title": "Kursangebot",
       "html": "",
@@ -22,44 +55,6 @@
       "pinned": false,
       "ausfall": false,
       "plan": null
-    },
-    {
-      "id": "4171233271",
-      "title": "Aktuell Donnerstag",
-      "html": "",
-      "text": "",
-      "section": "Stundenausfall/Vertretungsplan",
-      "url": "https://padlet.com/veerchristina/padlet-schatzelberg-gs-eltern-7w4dic7m9gbtmex7/wish/x5m7aoRKGEe4WkAV",
-      "attachment": "Eltern_VP_26_12_03.pdf",
-      "created_at": "2026-12-03T06:28:37.633Z",
-      "updated_at": "2026-12-03T06:28:37.637Z",
-      "pinned": false,
-      "ausfall": true,
-      "plan": {
-        "title": "Ausfall der Randstunden",
-        "date": "2026-12-03",
-        "weekday": "Donnerstag",
-        "rows": [
-          {
-            "stunde": "1.",
-            "klasse": "5b",
-            "info": "Entfällt/Betreuung gewährleistet"
-          },
-          {
-            "stunde": "5.+6.",
-            "klasse": "6a",
-            "info": "Entfällt/Betreuung gewährleistet"
-          },
-          {
-            "stunde": "5.+6.",
-            "klasse": "4c",
-            "info": "Entfällt/Betreuung ist gewährleistet"
-          }
-        ],
-        "notes": [
-          "Musikbetonungskurse von Abd entfallen bis auf Weiteres."
-        ]
-      }
     },
     {
       "id": "4169596495",
@@ -188,5 +183,5 @@
       "plan": null
     }
   ],
-  "content_changed_at": "2026-12-03T12:21:39+01:00"
+  "content_changed_at": "2026-12-04T05:35:37+01:00"
 }
