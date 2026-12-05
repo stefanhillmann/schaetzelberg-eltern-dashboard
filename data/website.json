@@ -36,13 +36,6 @@
   ],
   "events": [
     {
-      "date": "2026-12-04",
-      "date_text": "04.12.26 | 14-17 Uhr",
-      "time": "14-17 Uhr",
-      "title": "Weihnachtsbasteln",
-      "url": "https://schaetzelberg-gs.de/wp-content/uploads/2026/11/Flyer_Weihnachtsbasteln.png"
-    },
-    {
       "date": "2026-12-07",
       "date_text": "07.12. | 7:55 Uhr",
       "time": "7:55 Uhr",
@@ -69,7 +62,14 @@
       "time": "7:55 Uhr",
       "title": "3. Adventssingen",
       "url": null
+    },
+    {
+      "date": null,
+      "date_text": "23.12.26-01.01.27",
+      "time": null,
+      "title": "Weihnachtsferien",
+      "url": null
     }
   ],
-  "content_changed_at": "2026-12-04T05:35:42+01:00"
+  "content_changed_at": "2026-12-05T13:16:34+01:00"
 }
