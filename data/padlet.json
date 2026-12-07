@@ -10,29 +10,15 @@
   "ausfall_section": "Stundenausfall/Vertretungsplan",
   "posts": [
     {
-      "id": "4174626791",
-      "title": "Adventssingen 07.12.",
-      "html": "<p>Liebe Eltern,</p><p>am 07.12. beginnt ab 7:55 Uhr unser erstes Adventssingen auf dem Schulhof. Wir würden uns auch über die Teilnahme vieler Eltern freuen.</p><p>Mit freundlichen Grüßen</p><p>Julian Bräuer</p>",
-      "text": "Liebe Eltern,\nam 07.12. beginnt ab 7:55 Uhr unser erstes Adventssingen auf dem Schulhof. Wir würden uns auch über die Teilnahme vieler Eltern freuen.\nMit freundlichen Grüßen\nJulian Bräuer",
+      "id": "4175239902",
+      "title": "Montag, 07.12. NEU",
+      "html": "<p>Der Ausflug der 4c zur JVS entfällt heute leider.</p>",
+      "text": "Der Ausflug der 4c zur JVS entfällt heute leider.",
       "section": "Stundenausfall/Vertretungsplan",
-      "url": "https://padlet.com/veerchristina/padlet-schatzelberg-gs-eltern-7w4dic7m9gbtmex7/wish/wKmOZ5KxoyvPazMA",
-      "attachment": null,
-      "created_at": "2026-12-06T18:56:18.020Z",
-      "updated_at": "2026-12-06T18:56:18.020Z",
-      "pinned": false,
-      "ausfall": true,
-      "plan": null
-    },
-    {
-      "id": "4174625745",
-      "title": "Montag,07.12. vorab",
-      "html": "",
-      "text": "",
-      "section": "Stundenausfall/Vertretungsplan",
-      "url": "https://padlet.com/veerchristina/padlet-schatzelberg-gs-eltern-7w4dic7m9gbtmex7/wish/PR3NWxyN4079ab0O",
+      "url": "https://padlet.com/veerchristina/padlet-schatzelberg-gs-eltern-7w4dic7m9gbtmex7/wish/goElQy5l4XP4Q3yY",
       "attachment": "Eltern_VP_26_12_07.pdf",
-      "created_at": "2026-12-06T18:54:17.192Z",
-      "updated_at": "2026-12-06T18:54:17.195Z",
+      "created_at": "2026-12-07T06:19:01.322Z",
+      "updated_at": "2026-12-07T06:19:01.326Z",
       "pinned": false,
       "ausfall": true,
       "plan": {
@@ -46,13 +32,18 @@
             "info": "Entfällt/Betreuung gewährleistet"
           },
           {
-            "stunde": "6.",
-            "klasse": "6b",
+            "stunde": "1.",
+            "klasse": "5a",
             "info": "Entfällt/Betreuung gewährleistet"
           },
           {
-            "stunde": "6. / 7.",
+            "stunde": "5. - 7.",
             "klasse": "4c",
+            "info": "Entfällt/Betreuung gewährleistet"
+          },
+          {
+            "stunde": "6.",
+            "klasse": "6b",
             "info": "Entfällt/Betreuung gewährleistet"
           }
         ],
@@ -60,6 +51,20 @@
           "Um 7:55 Uhr findet das Adventssingen statt. Alle Eltern sind herzlichst zur Teilnahme eingeladen."
         ]
       }
+    },
+    {
+      "id": "4174626791",
+      "title": "Adventssingen 07.12.",
+      "html": "<p>Liebe Eltern,</p><p>am 07.12. beginnt ab 7:55 Uhr unser erstes Adventssingen auf dem Schulhof. Wir würden uns auch über die Teilnahme vieler Eltern freuen.</p><p>Mit freundlichen Grüßen</p><p>Julian Bräuer</p>",
+      "text": "Liebe Eltern,\nam 07.12. beginnt ab 7:55 Uhr unser erstes Adventssingen auf dem Schulhof. Wir würden uns auch über die Teilnahme vieler Eltern freuen.\nMit freundlichen Grüßen\nJulian Bräuer",
+      "section": "Stundenausfall/Vertretungsplan",
+      "url": "https://padlet.com/veerchristina/padlet-schatzelberg-gs-eltern-7w4dic7m9gbtmex7/wish/wKmOZ5KxoyvPazMA",
+      "attachment": null,
+      "created_at": "2026-12-06T18:56:18.020Z",
+      "updated_at": "2026-12-06T18:56:18.020Z",
+      "pinned": false,
+      "ausfall": true,
+      "plan": null
     },
     {
       "id": "4173041285",
@@ -202,5 +207,5 @@
       "plan": null
     }
   ],
-  "content_changed_at": "2026-12-07T00:15:36+01:00"
+  "content_changed_at": "2026-12-07T08:52:16+01:00"
 }
