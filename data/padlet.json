@@ -10,45 +10,64 @@
   "ausfall_section": "Stundenausfall/Vertretungsplan",
   "posts": [
     {
-      "id": "4177329871",
-      "title": "Mittwoch, 09.12.",
-      "html": "<p>Der Schwimmunterricht entfällt morgen für alle Klassen. 3a/3b erscheinen, wenn möglich, bitte zur 2. Stunde.</p>",
-      "text": "Der Schwimmunterricht entfällt morgen für alle Klassen. 3a/3b erscheinen, wenn möglich, bitte zur 2. Stunde.",
+      "id": "4178905134",
+      "title": "Donnerstag, 10.12. vorab",
+      "html": "<p>In beiden Hofpausen findet noch der Verkauf der letzten Konzerttickets im Eingangsbereich durch Frau Türker statt.</p>",
+      "text": "In beiden Hofpausen findet noch der Verkauf der letzten Konzerttickets im Eingangsbereich durch Frau Türker statt.",
       "section": "Stundenausfall/Vertretungsplan",
-      "url": "https://padlet.com/veerchristina/padlet-schatzelberg-gs-eltern-7w4dic7m9gbtmex7/wish/x5m7aoREgGdVWkAV",
-      "attachment": "Eltern_VP_26_12_09.pdf",
-      "created_at": "2026-12-08T14:39:05.700Z",
-      "updated_at": "2026-12-08T14:39:05.703Z",
+      "url": "https://padlet.com/veerchristina/padlet-schatzelberg-gs-eltern-7w4dic7m9gbtmex7/wish/J24jalRE82q4Z0A1",
+      "attachment": "Eltern_VP_26_12_10.pdf",
+      "created_at": "2026-12-09T16:00:23.032Z",
+      "updated_at": "2026-12-09T16:02:43.377Z",
       "pinned": false,
       "ausfall": true,
       "plan": {
         "title": "Ausfall der Randstunden",
-        "date": "2026-12-09",
-        "weekday": "Mittwoch",
+        "date": "2026-12-10",
+        "weekday": "Donnerstag",
         "rows": [
           {
-            "stunde": "1.",
-            "klasse": "3a,3b",
-            "info": "Schwimmen entfällt/Betreuung ist gewährleistet"
+            "stunde": "1./2.",
+            "klasse": "5b",
+            "info": "Entfällt/Betreuung ist gewährleistet"
           },
           {
             "stunde": "5.",
+            "klasse": "3a",
+            "info": "Entfällt/Betreuung ist gewährleistet"
+          },
+          {
+            "stunde": "5./6.",
+            "klasse": "6a",
+            "info": "Entfällt/Betreuung ist gewährleistet"
+          },
+          {
+            "stunde": "6.",
             "klasse": "3c",
-            "info": "Entfällt/Betreuung gewährleistet"
+            "info": "Entfällt/Betreuung ist gewährleistet"
           },
           {
             "stunde": "6.",
             "klasse": "4c",
-            "info": "Entfällt/Betreuung gewährleistet"
-          },
-          {
-            "stunde": "6.",
-            "klasse": "5b",
-            "info": "Entfällt/Betreuung gewährleistet"
+            "info": "Entfällt/Betreuung ist gewährleistet"
           }
         ],
         "notes": []
       }
+    },
+    {
+      "id": "4178310030",
+      "title": "Keine Änderungen  7:20 Uhr",
+      "html": "<p>Zur gestrigen Meldung </p>",
+      "text": "Zur gestrigen Meldung",
+      "section": "Stundenausfall/Vertretungsplan",
+      "url": "https://padlet.com/veerchristina/padlet-schatzelberg-gs-eltern-7w4dic7m9gbtmex7/wish/Xb8YaLPxE8z6ayn1",
+      "attachment": null,
+      "created_at": "2026-12-09T06:21:01.167Z",
+      "updated_at": "2026-12-09T06:21:50.467Z",
+      "pinned": false,
+      "ausfall": true,
+      "plan": null
     },
     {
       "id": "4173041285",
@@ -191,5 +210,5 @@
       "plan": null
     }
   ],
-  "content_changed_at": "2026-12-08T15:40:59+01:00"
+  "content_changed_at": "2026-12-09T18:01:46+01:00"
 }
