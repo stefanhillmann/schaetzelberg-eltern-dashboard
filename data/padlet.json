@@ -10,6 +10,20 @@
   "ausfall_section": "Stundenausfall/Vertretungsplan",
   "posts": [
     {
+      "id": "4183955911",
+      "title": "Weihnachtskonzert",
+      "html": "<p>Liebe Eltern,</p><p>hier die wichtigsten Informationen zu unserem Weihnachtskonzert am Dienstag, 15.12.2026, im Kirchensaal der Gemeinde Mariendorf-Ost:</p><p><br></p><p>• 16:30 Uhr: Die Konzertkinder treffen sich an der Kirche (Eingang Rixdorfer Straße).</p><p>• ab 16:45 Uhr: Einlass für Gäste</p><p>• 17:00 Uhr: Beginn des Konzerts</p><p><br></p><p>Bitte beachten Sie: Sie sind dafür verantwortlich, Ihr Kind pünktlich zur Kirche zu bringen. Es gibt keine gemeinsame Begleitung von der Schule aus.</p><p><br></p><p>Wir freuen uns auf Sie!</p><p>Herzliche Grüße</p><p>Ihr Musikteam</p>",
+      "text": "Liebe Eltern,\nhier die wichtigsten Informationen zu unserem Weihnachtskonzert am Dienstag, 15.12.2026, im Kirchensaal der Gemeinde Mariendorf-Ost:\n• 16:30 Uhr: Die Konzertkinder treffen sich an der Kirche (Eingang Rixdorfer Straße).\n• ab 16:45 Uhr: Einlass für Gäste\n• 17:00 Uhr: Beginn des Konzerts\nBitte beachten Sie: Sie sind dafür verantwortlich, Ihr Kind pünktlich zur Kirche zu bringen. Es gibt keine gemeinsame Begleitung von der Schule aus.\nWir freuen uns auf Sie!\nHerzliche Grüße\nIhr Musikteam",
+      "section": "Wichtige Informationen",
+      "url": "https://padlet.com/veerchristina/padlet-schatzelberg-gs-eltern-7w4dic7m9gbtmex7/wish/E851Q0Kxo4mdaVAb",
+      "attachment": null,
+      "created_at": "2026-12-14T09:27:11.993Z",
+      "updated_at": "2026-12-14T09:27:20.523Z",
+      "pinned": false,
+      "ausfall": false,
+      "plan": null
+    },
+    {
       "id": "4183150429",
       "title": "Planung Montag 14.12.2026",
       "html": "",
@@ -44,20 +58,6 @@
         ],
         "notes": []
       }
-    },
-    {
-      "id": "4183014519",
-      "title": "2. Adventssingen (14.12.)",
-      "html": "<p>Wir laden Sie herzlichst zu unserem zweiten Adventssingen ein.</p><p>Zeit: ab 7:50 Uhr</p><p>Ort: Schulhof</p><p>Lieder: Leise rieselt der Schnee // In der Weihnachtsbäckerei</p><p>Wir freuen uns schon auf Sie!</p>",
-      "text": "Wir laden Sie herzlichst zu unserem zweiten Adventssingen ein.\nZeit: ab 7:50 Uhr\nOrt: Schulhof\nLieder: Leise rieselt der Schnee // In der Weihnachtsbäckerei\nWir freuen uns schon auf Sie!",
-      "section": "Stundenausfall/Vertretungsplan",
-      "url": "https://padlet.com/veerchristina/padlet-schatzelberg-gs-eltern-7w4dic7m9gbtmex7/wish/94PGWnLYg0bAQLRV",
-      "attachment": null,
-      "created_at": "2026-12-13T15:38:41.668Z",
-      "updated_at": "2026-12-13T15:46:09.747Z",
-      "pinned": false,
-      "ausfall": true,
-      "plan": null
     },
     {
       "id": "4173041285",
@@ -200,5 +200,5 @@
       "plan": null
     }
   ],
-  "content_changed_at": "2026-12-14T08:43:25+01:00"
+  "content_changed_at": "2026-12-14T20:42:40+01:00"
 }
