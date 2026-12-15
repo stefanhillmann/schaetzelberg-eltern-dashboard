@@ -10,6 +10,47 @@
   "ausfall_section": "Stundenausfall/Vertretungsplan",
   "posts": [
     {
+      "id": "4185793447",
+      "title": "Am Vorabend vom Mittwoch 16.12.",
+      "html": "",
+      "text": "",
+      "section": "Stundenausfall/Vertretungsplan",
+      "url": "https://padlet.com/veerchristina/padlet-schatzelberg-gs-eltern-7w4dic7m9gbtmex7/wish/wKmOZ5Kd4VDVazMA",
+      "attachment": "Eltern_VP_26_12_16.pdf",
+      "created_at": "2026-12-15T14:45:25.253Z",
+      "updated_at": "2026-12-15T14:45:25.257Z",
+      "pinned": false,
+      "ausfall": true,
+      "plan": {
+        "title": "Ausfall der Randstunden",
+        "date": "2026-12-16",
+        "weekday": "Mittwoch",
+        "rows": [
+          {
+            "stunde": "1.-6.St.",
+            "klasse": "6a",
+            "info": "Unterricht entfällt heute: Schülerinnen und Schüler können zu Hause bleiben; es kann nur Notbetreuung angeboten werden"
+          },
+          {
+            "stunde": "1.St.",
+            "klasse": "4c",
+            "info": "Entfällt; Kinder können zur 2.Stunde kommen; Betreuung aber gewährleistet"
+          },
+          {
+            "stunde": "5.+6.",
+            "klasse": "4b",
+            "info": "Entfällt/Betreuung ist gewährleistet"
+          },
+          {
+            "stunde": "6.St.",
+            "klasse": "5a",
+            "info": "Entfällt/Betreuung ist gewährleistet"
+          }
+        ],
+        "notes": []
+      }
+    },
+    {
       "id": "4183955911",
       "title": "Weihnachtskonzert",
       "html": "<p>Liebe Eltern,</p><p>hier die wichtigsten Informationen zu unserem Weihnachtskonzert am Dienstag, 15.12.2026, im Kirchensaal der Gemeinde Mariendorf-Ost:</p><p><br></p><p>• 16:30 Uhr: Die Konzertkinder treffen sich an der Kirche (Eingang Rixdorfer Straße).</p><p>• ab 16:45 Uhr: Einlass für Gäste</p><p>• 17:00 Uhr: Beginn des Konzerts</p><p><br></p><p>Bitte beachten Sie: Sie sind dafür verantwortlich, Ihr Kind pünktlich zur Kirche zu bringen. Es gibt keine gemeinsame Begleitung von der Schule aus.</p><p><br></p><p>Wir freuen uns auf Sie!</p><p>Herzliche Grüße</p><p>Ihr Musikteam</p>",
@@ -22,42 +63,6 @@
       "pinned": false,
       "ausfall": false,
       "plan": null
-    },
-    {
-      "id": "4183150429",
-      "title": "Planung Montag 14.12.2026",
-      "html": "",
-      "text": "",
-      "section": "Stundenausfall/Vertretungsplan",
-      "url": "https://padlet.com/veerchristina/padlet-schatzelberg-gs-eltern-7w4dic7m9gbtmex7/wish/dMA1W8K68741Z4OV",
-      "attachment": "Eltern_VP_26_12_14.pdf",
-      "created_at": "2026-12-13T18:56:04.157Z",
-      "updated_at": "2026-12-14T06:21:30.766Z",
-      "pinned": false,
-      "ausfall": true,
-      "plan": {
-        "title": "Ausfall der Randstunden",
-        "date": "2026-12-14",
-        "weekday": "Montag",
-        "rows": [
-          {
-            "stunde": "1.St.",
-            "klasse": "6a",
-            "info": "Entfällt; Kinder können zur 2.Stunde kommen; Betreuung aber gewährleistet"
-          },
-          {
-            "stunde": "5.",
-            "klasse": "3b",
-            "info": "Entfällt/Betreuung gewährleistet"
-          },
-          {
-            "stunde": "6.+7.St.",
-            "klasse": "3c",
-            "info": "Entfällt/Betreuung ist gewährleistet bis 13:30; Hortkinder darüber hinaus"
-          }
-        ],
-        "notes": []
-      }
     },
     {
       "id": "4173041285",
@@ -200,5 +205,5 @@
       "plan": null
     }
   ],
-  "content_changed_at": "2026-12-14T20:42:40+01:00"
+  "content_changed_at": "2026-12-16T00:28:43+01:00"
 }
