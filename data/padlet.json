@@ -10,35 +10,25 @@
   "ausfall_section": "Stundenausfall/Vertretungsplan",
   "posts": [
     {
-      "id": "4187427810",
-      "title": "Aktuell 7:15 Uhr Donnerstag 17.12.",
+      "id": "4188640222",
+      "title": "Vorabend Freitag 18.12.",
       "html": "",
       "text": "",
       "section": "Stundenausfall/Vertretungsplan",
-      "url": "https://padlet.com/veerchristina/padlet-schatzelberg-gs-eltern-7w4dic7m9gbtmex7/wish/E1P8aXrPm0rjZwA9",
-      "attachment": "Eltern_VP_26_12_17.pdf",
-      "created_at": "2026-12-16T19:05:58.098Z",
-      "updated_at": "2026-12-17T06:10:59.122Z",
+      "url": "https://padlet.com/veerchristina/padlet-schatzelberg-gs-eltern-7w4dic7m9gbtmex7/wish/9kmlZV2dpljyZpgV",
+      "attachment": "Eltern_VP_26_12_18.pdf",
+      "created_at": "2026-12-17T16:33:27.632Z",
+      "updated_at": "2026-12-17T16:33:27.635Z",
       "pinned": false,
       "ausfall": true,
       "plan": {
         "title": "Ausfall der Randstunden",
-        "date": "2026-12-17",
-        "weekday": "Donnerstag",
+        "date": "2026-12-18",
+        "weekday": "Freitag",
         "rows": [
           {
-            "stunde": "1.+2.St.",
-            "klasse": "5b",
-            "info": "Entfällt; Kinder können zur 3. St. kommen; Betreuung ist ab 8 Uhr gewährleistet"
-          },
-          {
-            "stunde": "1.St.",
-            "klasse": "3b",
-            "info": "Entfällt; Kinder können zur 2.Stunde kommen; Betreuung aber gewährleistet"
-          },
-          {
             "stunde": "5.+6.",
-            "klasse": "6a",
+            "klasse": "4c",
             "info": "Entfällt/Betreuung ist gewährleistet"
           }
         ],
@@ -172,5 +162,5 @@
       "plan": null
     }
   ],
-  "content_changed_at": "2026-12-17T10:38:08+01:00"
+  "content_changed_at": "2026-12-17T22:08:19+01:00"
 }
