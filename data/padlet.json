@@ -3,12 +3,27 @@
   "padlet_url": "https://padlet.com/veerchristina/padlet-schatzelberg-gs-eltern-7w4dic7m9gbtmex7",
   "sections": [
     "Stundenausfall/Vertretungsplan",
+    "Übergang",
     "Wichtige Informationen",
     "Kursplan Musikbetonung",
     "Elternkurse"
   ],
   "ausfall_section": "Stundenausfall/Vertretungsplan",
   "posts": [
+    {
+      "id": "4189531335",
+      "title": "Tag der offenen Tür",
+      "html": "",
+      "text": "",
+      "section": "Übergang",
+      "url": "https://padlet.com/veerchristina/padlet-schatzelberg-gs-eltern-7w4dic7m9gbtmex7/wish/mDRxWBK8E1dVajb1",
+      "attachment": "2_neuerFlyer_Minna_Cauer_Schule_2.pdf",
+      "created_at": "2026-12-18T11:44:37.826Z",
+      "updated_at": "2026-12-18T11:44:37.828Z",
+      "pinned": false,
+      "ausfall": false,
+      "plan": null
+    },
     {
       "id": "4188640222",
       "title": "Vorabend Freitag 18.12.",
@@ -162,5 +177,5 @@
       "plan": null
     }
   ],
-  "content_changed_at": "2026-12-17T22:08:19+01:00"
+  "content_changed_at": "2026-12-18T15:56:06+01:00"
 }
