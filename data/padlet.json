@@ -25,32 +25,6 @@
       "plan": null
     },
     {
-      "id": "4188640222",
-      "title": "Vorabend Freitag 18.12.",
-      "html": "",
-      "text": "",
-      "section": "Stundenausfall/Vertretungsplan",
-      "url": "https://padlet.com/veerchristina/padlet-schatzelberg-gs-eltern-7w4dic7m9gbtmex7/wish/9kmlZV2dpljyZpgV",
-      "attachment": "Eltern_VP_26_12_18.pdf",
-      "created_at": "2026-12-17T16:33:27.632Z",
-      "updated_at": "2026-12-17T16:33:27.635Z",
-      "pinned": false,
-      "ausfall": true,
-      "plan": {
-        "title": "Ausfall der Randstunden",
-        "date": "2026-12-18",
-        "weekday": "Freitag",
-        "rows": [
-          {
-            "stunde": "5.+6.",
-            "klasse": "4c",
-            "info": "Entfällt/Betreuung ist gewährleistet"
-          }
-        ],
-        "notes": []
-      }
-    },
-    {
       "id": "4186919617",
       "title": "Beratungsangebote für Eltern",
       "html": "",
@@ -177,5 +151,5 @@
       "plan": null
     }
   ],
-  "content_changed_at": "2026-12-18T15:56:06+01:00"
+  "content_changed_at": "2026-12-19T20:45:08+01:00"
 }
