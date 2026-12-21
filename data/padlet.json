@@ -27,16 +27,38 @@
     {
       "id": "4190719309",
       "title": "Ausfall von Randstunden für Montag 21.12.2026",
-      "html": "<p>Uns liegen bis jetzt keine Ausfälle für morgen vor. Bitte schauen Sie morgen früh nach, ob es Änderungen gibt.</p><p>Schönen 4.Advent 🎄</p>",
-      "text": "Uns liegen bis jetzt keine Ausfälle für morgen vor. Bitte schauen Sie morgen früh nach, ob es Änderungen gibt.\nSchönen 4.Advent 🎄",
+      "html": "<p>🎄</p><p><br></p>",
+      "text": "🎄",
       "section": "Stundenausfall/Vertretungsplan",
       "url": "https://padlet.com/veerchristina/padlet-schatzelberg-gs-eltern-7w4dic7m9gbtmex7/wish/zV61Q6ElO241aO98",
-      "attachment": null,
+      "attachment": "Eltern_VP_26_12_21.pdf",
       "created_at": "2026-12-20T15:15:26.805Z",
-      "updated_at": "2026-12-20T15:15:26.805Z",
+      "updated_at": "2026-12-21T06:25:56.062Z",
       "pinned": false,
       "ausfall": true,
-      "plan": null
+      "plan": {
+        "title": "Ausfall der Randstunden",
+        "date": "2026-12-21",
+        "weekday": "Montag",
+        "rows": [
+          {
+            "stunde": "5.+6.",
+            "klasse": "6b",
+            "info": "Entfallen/Betreuung bis 13:30/Hortkinder länger"
+          },
+          {
+            "stunde": "5.",
+            "klasse": "3c",
+            "info": "Entfällt/Betreuung gewährleistet"
+          },
+          {
+            "stunde": "6.+7.St.",
+            "klasse": "5a",
+            "info": "Entfällt/Betreuung ist gewährleistet bis 13:30; Hortkinder darüber hinaus"
+          }
+        ],
+        "notes": []
+      }
     },
     {
       "id": "4189531335",
@@ -76,20 +98,6 @@
       "attachment": "Plakat_ADHS_2027_Pubert_t.pdf",
       "created_at": "2026-12-03T07:40:48.211Z",
       "updated_at": "2026-12-03T07:40:48.214Z",
-      "pinned": false,
-      "ausfall": false,
-      "plan": null
-    },
-    {
-      "id": "4169596495",
-      "title": "Adventssingen",
-      "html": "",
-      "text": "",
-      "section": "Wichtige Informationen",
-      "url": "https://padlet.com/veerchristina/padlet-schatzelberg-gs-eltern-7w4dic7m9gbtmex7/wish/j40PQD704RmJavXB",
-      "attachment": "Einladung_Adventssingen_Eltern_1.pdf",
-      "created_at": "2026-12-02T07:10:00.905Z",
-      "updated_at": "2026-12-02T07:10:00.909Z",
       "pinned": false,
       "ausfall": false,
       "plan": null
@@ -179,5 +187,5 @@
       "plan": null
     }
   ],
-  "content_changed_at": "2026-12-20T20:15:32+01:00"
+  "content_changed_at": "2026-12-21T11:54:49+01:00"
 }
